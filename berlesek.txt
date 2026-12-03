@@ -1,0 +1,8 @@
+﻿CegNev;TeremTipus;BereltOrak;ResztvevokSzama;KaveSzunet
+TechNova Kft.;NAGYTEREM;6;85;true
+GreenSolutions Bt.;KISTEREM;3;18;false
+DataCore Zrt.;NAGYTEREM;8;120;true
+SoftWave Kft.;KISTEREM;4;25;true
+CyberShield Zrt.;NAGYTEREM;2;60;false
+CloudNet Bt.;KISTEREM;5;15;true
+NextGen Kft.;NAGYTEREM;4;95;false
