@@ -26,7 +26,7 @@ namespace KonferenciaBerles
         {
             int dij = 12000 * BereltOrak;
             if (TeremTipus == "NAGYTEREM") dij = 25000 * BereltOrak;
-            if (KaveSzunet) dij += 1800;
+            if (KaveSzunet) dij += 1800*ResztvevokSzama;
             if (BereltOrak >= 6) return (int)(dij * 0.9);
             return dij;
         }
@@ -35,7 +35,7 @@ namespace KonferenciaBerles
         {
             string kave = "Kávészünet nélkül";
             if (KaveSzunet) kave = "Kávészünettel";
-            return $"{CegNev} ({TeremTipus}): {BereltOrak} óra, {ResztvevokSzama} fő [{kave}] - Fizetendő: {FizetendoOsszeg} Ft";
+            return $"{CegNev} ({TeremTipus}): {BereltOrak} óra, {ResztvevokSzama} fő [{kave}] - Fizetendő: {FizetendoOsszeg()} Ft";
         }
     }
 }
